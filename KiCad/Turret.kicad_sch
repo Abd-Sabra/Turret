@@ -3550,7 +3550,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 140.97 82.5499 90)
+			(at 140.97 81.9499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

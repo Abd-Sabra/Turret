@@ -144,7 +144,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x08"
+		(property "Value" "TB6612 control"
 			(at 0 20.55 0)
 			(layer "F.Fab")
 			(uuid "a7c43952-83a4-4817-a9d1-9487758784c1")
@@ -480,7 +480,7 @@
 				)
 			)
 		)
-		(property "Value" "Screw_Terminal_01x02"
+		(property "Value" "Battery 6 V"
 			(at 2.84 6.47 0)
 			(layer "F.Fab")
 			(uuid "8f86765c-c33b-46a2-ab3c-ad9e00443e08")
@@ -826,7 +826,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x06"
+		(property "Value" "Motor + encoder"
 			(at 0 15.08 90)
 			(layer "F.Fab")
 			(uuid "c934d801-f506-40ef-a50d-4acafeacd935")
@@ -1111,7 +1111,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x19"
+		(property "Value" "ESP32 left"
 			(at 0 48.49 0)
 			(layer "F.Fab")
 			(uuid "6660ff7d-c223-4f7e-8882-17e771f5e1bd")
@@ -1570,7 +1570,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x19"
+		(property "Value" "ESP32 right"
 			(at 0 48.49 0)
 			(layer "F.Fab")
 			(uuid "48a067d2-8370-4254-a79e-5a3cfbbbd0da")
@@ -2029,7 +2029,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x08"
+		(property "Value" "TB6612 power"
 			(at 0 20.55 0)
 			(layer "F.Fab")
 			(uuid "af999565-67d4-48b8-b6fa-2def72374b0e")
@@ -3976,6 +3976,85 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "TB6612"
+		(at 141.04 73 0)
+		(layer "F.SilkS")
+		(uuid "f89b8f3c-975b-47dc-a363-7e0878fb60c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "VM"
+		(at 146.6 89.5 0)
+		(layer "F.SilkS")
+		(uuid "c104d2db-10b4-46c3-bb74-cf1c80f57499")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "PWMA"
+		(at 135.6 89.5 0)
+		(layer "F.SilkS")
+		(uuid "4a76f100-444b-4b57-8d4c-77339cf7ea73")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "GND"
+		(at 136.42 93.7 0)
+		(layer "F.SilkS")
+		(uuid "2c8a6d2d-7c1b-4373-bd2b-0c2254b0c4ba")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "A"
+		(at 138.96 93.7 0)
+		(layer "F.SilkS")
+		(uuid "f1834f5b-b8fe-4ecb-88c8-a075a025ac8c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "B"
+		(at 141.5 93.7 0)
+		(layer "F.SilkS")
+		(uuid "3e4026c5-e0c7-4712-b0ce-712b91c8437e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "3V3"
+		(at 144.04 93.7 0)
+		(layer "F.SilkS")
+		(uuid "d814b848-e1b5-4d17-9649-1c4088319e45")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+		)
+	)
 	(gr_text "M1"
 		(at 133 99 0)
 		(layer "F.SilkS")
@@ -4086,8 +4165,8 @@
 	)
 	(via
 		(at 148 92.5)
-		(size 0.6)
-		(drill 0.3)
+		(size 1.2)
+		(drill 0.6)
 		(layers "F.Cu" "B.Cu")
 		(net "+BATT")
 		(uuid "a94d0ee5-b5bf-4996-bf39-65b16d897117")
