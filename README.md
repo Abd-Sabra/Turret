@@ -32,6 +32,6 @@ The board connects an ESP32, a TB6612 motor driver, a 6 V battery pack, a capaci
 
 - [x] Schematic (KiCad, ERC without errors)
 - [x] PCB layout (KiCad, DRC without errors), not manufactured yet
-- [ ] Motor and encoder on a breadboard
-- [ ] Motor control code (C++)
-- [ ] Object tracking with the camera
+- [x] Motor and encoder on a breadboard
+- [x] Motor control code (C++)
+- [x] Object tracking with the camera
